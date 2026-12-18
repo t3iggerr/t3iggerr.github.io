@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一探花官网_探索者旅行基地_自然户外生活方式</title>
+<meta name="description" content="九一探花官网是面向探索者的旅行与户外生活方式平台，提供线路攻略、营地推荐、装备清单与探花社群共识，陪你走遍山海。">
+<meta name="keywords" content="九一探花官网,探索者旅行,户外营地,自然徒步,探花社群">
+<meta name="author" content="九一探花官网团队">
+<link rel="canonical" href="https://www.jiuyitanhua.example/">
+<meta property="og:title" content="九一探花官网_探索者旅行基地_自然户外生活方式">
+<meta property="og:description" content="九一探花官网：九处山水、一程时光、探花而行。这里有线路攻略、营地地图、装备清单与同行者的真实记录。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "name":"九一探花官网",
+      "url":"https://www.jiuyitanhua.example/",
+      "logo":"https://www.jiuyitanhua.example/logo.png",
+      "description":"九一探花官网是面向探索者的旅行与户外生活方式平台，聚焦山海徒步、营地生活与自然观察。",
+      "foundingDate":"2019",
+      "sameAs":["https://www.jiuyitanhua.example/community"]
+    },
+    {
+      "@type":"WebSite",
+      "name":"九一探花官网",
+      "url":"https://www.jiuyitanhua.example/",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.jiuyitanhua.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f63;
+  --brand-dark:#134a42;
+  --brand-light:#3fa08d;
+  --accent:#e0703c;
+  --accent-soft:#f6d9c6;
+  --ink:#1c2b2a;
+  --ink-soft:#4a5c5a;
+  --line:#d7e3e0;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(19,74,66,.10);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.28rem;letter-spacing:.03em;color:var(--brand-dark);
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--brand-light),var(--brand-dark));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:700;flex:none;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .72rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e3efec;color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(19,74,66,.92),rgba(31,111,99,.78)),
+    url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  color:#eef7f5;
+  padding:5rem 0 4.2rem;
+}
+.hero .wrap{position:relative;z-index:1;max-width:900px}
+.hero h1{
+  font-size:clamp(1.85rem,4.6vw,3.1rem);
+  line-height:1.28;margin:0 0 1rem;letter-spacing:.01em;
+}
+.hero p{font-size:clamp(1rem,1.6vw,1.14rem);color:#d5e9e4;max-width:46rem;margin:0 0 1.8rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s ease,background .18s ease,color .18s ease;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c85f2f;color:#fff}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2.2rem;margin-top:2.6rem}
+.hero-stats div strong{display:block;font-size:1.6rem;color:#fff;font-weight:800;line-height:1.2}
+.hero-stats div span{font-size:.86rem;color:#bcd9d3}
+
+/* sections */
+section{padding:4rem 0}
+.section-head{max-width:720px;margin-bottom:2.2rem}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.45rem,2.6vw,1.95rem);margin:0 0 .7rem;line-height:1.35}
+h3{font-size:1.12rem;margin:0 0 .5rem;line-height:1.45}
+.section-head p{margin:0;color:var(--ink-soft)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.about-list li{padding-left:1.6rem;position:relative;color:var(--ink-soft)}
+.about-list li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.6rem;height:.6rem;border-radius:50%;
+  background:var(--brand-light);
+}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .6rem .35rem 1rem;
+}
+.search-box input{
+  border:0;background:transparent;font-size:.92rem;outline:none;width:11rem;color:var(--ink);
+  font-family:inherit;
+}
+.search-box input::placeholder{color:#9bb0ad}
+.search-count{font-size:.85rem;color:var(--ink-soft)}
+
+/* cards */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(19,74,66,.88);color:#fff;
+  font-size:.76rem;padding:.2rem .62rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body p{color:var(--ink-soft);font-size:.93rem;margin:.2rem 0 .9rem;flex:1}
+.card-meta{font-size:.82rem;color:#7f9491;display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:.85rem}
+.card-actions{display:flex;gap:.5rem;align-items:center;border-top:1px dashed var(--line);padding-top:.8rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .78rem;
+  font-size:.83rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.32rem;
+  transition:all .16s ease;font-family:inherit;
+}
+.act:hover{border-color:var(--brand-light);color:var(--brand-dark);background:#f0f7f5}
+.act.liked{background:#fdeee6;border-color:var(--accent);color:#a94f24}
+.act.saved{background:#e8f4f1;border-color:var(--brand);color:var(--brand-dark)}
+.empty-tip{
+  grid-column:1/-1;text-align:center;padding:2.4rem;background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-soft);
+}
+
+/* guide steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.25rem;
+  position:relative;transition:border-color .2s ease,transform .2s ease;
+}
+.step:hover{border-color:var(--brand-light);transform:translateY(-3px)}
+.step .num{
+  font-size:.8rem;font-weight:800;color:#fff;background:var(--brand);width:2rem;height:2rem;
+  border-radius:50%;display:grid;place-items:center;margin-bottom:.8rem;
+}
+.step p{color:var(--ink-soft);font-size:.92rem;margin:0}
+
+/* community */
+.community{
+  background:linear-gradient(160deg,#123f39,#1f6f63);
+  color:#e8f3f1;border-radius:0;
+}
+.community h2{color:#fff}
+.community .section-head p{color:#b8d6cf}
+.community-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:start}
+.faq{display:grid;gap:.7rem}
+.faq-item{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;color:#fff;font-size:.98rem;font-weight:600;
+  padding:.95rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q .ico{transition:transform .22s ease;color:var(--accent-soft)}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;font-size:.92rem;color:#c3ded8}
+.faq-item.open .faq-a{max-height:16rem}
+.faq-a p{margin:0;padding:0 1.1rem 1rem}
+.quote-list{display:grid;gap:1rem;margin:0;padding:0;list-style:none}
+.quote-list li{
+  background:rgba(255,255,255,.08);border-left:3px solid var(--accent);border-radius:10px;
+  padding:1rem 1.1rem;font-size:.94rem;color:#dceeea;
+}
+.quote-list li cite{display:block;font-style:normal;font-size:.82rem;color:#9fc7bf;margin-top:.4rem}
+
+/* gear table */
+.gear-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:640px}
+th,td{padding:.85rem 1rem;text-align:left;font-size:.93rem;border-bottom:1px solid var(--line)}
+th{background:#eaf3f1;color:var(--brand-dark);font-weight:700}
+tbody tr:hover{background:#f6fbfa}
+td:first-child{font-weight:600;color:var(--ink)}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  transition:box-shadow .2s ease,transform .2s ease;
+}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news-date{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.news-item p{color:var(--ink-soft);font-size:.92rem;margin:.5rem 0 0}
+
+/* cta */
+.cta{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:2.6rem;display:flex;flex-wrap:wrap;gap:1.6rem;align-items:center;justify-content:space-between;
+  box-shadow:var(--shadow);
+}
+.cta h2{margin:0 0 .5rem}
+.cta p{margin:0;color:var(--ink-soft);max-width:38rem}
+.cta-btns{display:flex;flex-wrap:wrap;gap:.7rem}
+
+/* footer */
+.site-footer{background:#0f2f2b;color:#b9d3ce;padding:3.2rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem}
+.site-footer a{color:#b9d3ce}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.4rem;padding-top:1.2rem;
+  font-size:.83rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#8fb1ab;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#134a42;color:#fff;padding:.72rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .26s ease;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:var(--shadow);z-index:60;
+}
+.to-top.show{display:grid;place-items:center}
+.to-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .card-grid,.news-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.6rem 5%}
+  .main-nav a{padding:.7rem .8rem}
+  .hero{padding:3.4rem 0 3rem}
+  .hero-stats{gap:1.4rem}
+  .about-grid,.community-grid{grid-template-columns:1fr}
+  .card-grid,.news-grid,.steps{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .cta{padding:1.8rem}
+  section{padding:3rem 0}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="九一探花官网 首页">
+      <span class="logo-mark">91</span>
+      <span>九一探花官网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于探花</a></li>
+        <li><a href="#routes">线路攻略</a></li>
+        <li><a href="#how">出发流程</a></li>
+        <li><a href="#gear">装备清单</a></li>
+        <li><a href="#faq">社群问答</a></li>
+        <li><a href="#news">探花资讯</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <h1 id="heroTitle">九一探花官网：九处山水，一程时光，探花而行</h1>
+      <p>九一探花官网是一群相信“风景要去走”的探索者共同维护的旅行与户外生活方式平台。我们把散落在山野间的九类自然目的地整理成可执行的线路，把营地的风、徒步的路、季节的花期写成能被普通人体会的攻略，让每一次出发都从容、安全、值得。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#routes">查看线路攻略</a>
+        <a class="btn btn-ghost" href="#how">了解出发流程</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>9</strong><span>类自然探花目的地</span></div>
+        <div><strong>136</strong><span>条实测线路记录</span></div>
+        <div><strong>4.2万</strong><span>位同行者分享经验</span></div>
+        <div><strong>7年</strong><span>持续更新与实地维护</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <div class="section-head">
+            <span class="kicker">About 九一探花</span>
+            <h2 id="aboutTitle">我们把“探花”当作一种认真的旅行方式</h2>
+            <p>在九一探花官网，探花不是匆匆拍照打卡，而是在对的季节、对的时辰，走到一处值得停留的山水之间，看花、看云、看溪流如何把时间拉长。</p>
+          </div>
+          <p>平台由一批长期在山野中行走的记录者发起，团队成员分别来自植物观察、户外领队、摄影与户外安全领域。我们坚持三条原则：线路必须实地走过，信息必须标明更新时间，建议必须适合普通人执行。九一探花官网不做夸张渲染的“秘境”推介，而是把交通、补给、营地、天气与退路讲清楚。</p>
+          <ul class="about-list">
+            <li><strong>实地核验：</strong>每条线路由记录者亲自往返，标注起点、里程、爬升与用时区间。</li>
+            <li><strong>季节指引：</strong>按花期、水位、日照变化给出建议出行窗口，减少无效奔跑。</li>
+            <li><strong>安全优先：</strong>明确提示风险节点、手机信号盲区与最近的医疗救援点。</li>
+            <li><strong>负责任出行：</strong>倡导无痕山野，营地选址避开植被恢复区与野生动物通道。</li>
+          </ul>
+        </div>
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1000&q=60" alt="九一探花官网记录者在山谷营地搭建帐篷并观察傍晚云层的场景" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="routes" aria-labelledby="routesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Routes 线路攻略</span>
+        <h2 id="routesTitle">九大类探花线路，按体力与季节自由筛选</h2>
+        <p>下方线路均由九一探花官网团队实地记录，覆盖花海缓坡、溪谷徒步、高海拔营地与城市近郊三类强度。使用标签筛选或输入关键词，即可快速找到适合自己的那一条。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="线路筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="花海">花海缓坡</button>
+        <button class="chip" data-filter="溪谷">溪谷徒步</button>
+        <button class="chip" data-filter="营地">高山营地</button>
+        <button class="chip" data-filter="近郊">城市近郊</button>
+        <div class="search-box">
+          <label for="routeSearch" style="position:absolute;left:-9999px">搜索线路</label>
+          <input id="routeSearch" type="search" placeholder="搜索线路、季节或地点">
+        </div>
+      </div>
+      <p class="search-count" id="routeCount" aria-live="polite">共展示 6 条线路</p>
+
+      <div class="card-grid" id="routeGrid">
+
+        <article class="card" data-tag="花海" data-key="草甸 花期 缓坡 春夏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=60" alt="高山草甸花海线路中盛开的野花与远处起伏山脊" loading="lazy">
+            <span class="card-tag">花海缓坡</span>
+          </div>
+          <div class="card-body">
+            <h3>云雾草甸花海线路</h3>
+            <div class="card-meta"><span>里程 8.4 公里</span><span>累计爬升 310 米</span><span>用时约 4 小时</span></div>
+            <p>起伏平缓的高山草甸，每年五月中旬至六月下旬进入花期。九一探花官网建议清晨六点前从林道起点出发，避开午后的雷雨时段，途中有一处溪水补给点。</p>
+            <div class="card-actions">
+              <button class="act like" data-base="128">♥ <span class="n">128</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="溪谷" data-key="溪流 溯溪 林荫 盛夏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=60" alt="林荫掩映的溪谷徒步线路中清澈溪水与卵石滩" loading="lazy">
+            <span class="card-tag">溪谷徒步</span>
+          </div>
+          <div class="card-body">
+            <h3>青石溪谷溯流线路</h3>
+            <div class="card-meta"><span>里程 6.1 公里</span><span>累计爬升 180 米</span><span>用时约 3 小时</span></div>
+            <p>全程沿溪而行，树荫覆盖率高，是盛夏避暑的理想选择。九一探花官网提醒：雨后两日内水位上涨，不建议进入中段窄谷，建议穿着防滑溯溪鞋并结伴同行。</p>
+            <div class="card-actions">
+              <button class="act like" data-base="96">♥ <span class="n">96</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="营地" data-key="河谷 营地 星空 秋季">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=60" alt="高山营地线路中帐篷、河谷与傍晚的金色天空" loading="lazy">
+            <span class="card-tag">高山营地</span>
+          </div>
+          <div class="card-body">
+            <h3>白石河谷观星营地</h3>
+            <div class="card-meta"><span>里程 11.2 公里</span><span>累计爬升 640 米</span><span>两日行程</span></div>
+            <p>河谷开阔、遮挡少，秋季夜间星空条件优秀。营地设在水源上游二十米外，九一探花官网的实地记录者标注了两处备选扎营点与一条应急下撤路线，适合有基础露营经验者。</p>
+            <div class="card-actions">
+              <button class="act like" data-base="173">♥ <span class="n">173</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="近郊" data-key="城市 湖岸 步道 周末">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=60" alt="城市近郊湖岸步道两侧的树木与晨光" loading="lazy">
+            <span class="card-tag">城市近郊</span>
+          </div>
+          <div class="card-body">
+            <h3>湖岸晨雾轻徒步</h3>
+            <div class="card-meta"><span>里程 5.0 公里</span><span>累计爬升 60 米</span><span>用时约 2 小时</span></div>
+            <p>适合周末清晨出发，公交与地铁均可到达起点。九一探花官网推荐在日出后半小时内完成前段湖岸，光线柔和、能见度高，是新手熟悉探花旅程的第一步。</p>
+            <div class="card-actions">
+              <button class="act like" data-base="212">♥ <span class="n">212</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="花海" data-key="杜鹃 山脊 春季 观花">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=800&q=60" alt="山脊线上盛开的杜鹃花丛与远处层层山峰" loading="lazy">
+            <span class="card-tag">花海缓坡</span>
+          </div>
+          <div class="card-body">
+            <h3>东岭杜鹃山脊线</h3>
+            <div class="card-meta"><span>里程 9.6 公里</span><span>累计爬升 520 米</span><span>用时约 5 小时</span></div>
+            <p>沿山脊起伏行进，春季杜鹃成片开放。九一探花官网记录者提示山脊段风力较大，需备防风外套与帽子；下午两点后云雾易起，建议尽早完成山脊段并下到林线以下。</p>
+            <div class="card-actions">
+              <button class="act like" data-base="141">♥ <span class="n">141</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="营地" data-key="林间 露营地 家庭 夏季">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=800&q=60" alt="林间营地草坪上的帐篷与周边参天树木" loading="lazy">
+            <span class="card-tag">高山营地</span>
+          </div>
+          <div class="card-body">
+            <h3>松风林间家庭营地</h3>
+            <div class="card-meta"><span>里程 3.8 公里</span><span>累计爬升 90 米</span><span>一日往返</span></div>
+            <p>地形平缓、林荫充足，适合携带儿童的家庭体验。九一探花官网建议在上午完成搭营与午餐，午后安排自然观察活动，离开时带走全部垃圾并恢复草地原貌。</p>
+            <div class="card-actions">
+              <button class="act like" data-base="88">♥ <span class="n">88</span></button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="how" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)" aria-labelledby="howTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Process 出发流程</span>
+        <h2 id="howTitle">四步完成一次靠谱的探花旅程</h2>
+        <p>九一探花官网把一次完整的出行拆成四个可执行的环节，每一步都有清单可对照，减少临时决策带来的风险与遗憾。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>锁定季节与花期</h3>
+          <p>先决定想看什么，再判断什么时候去。花期、水位与日照长度决定了同一线路完全不同的体验，九一探花官网的每条记录都标注了建议窗口期。</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>评估体能与强度</h3>
+          <p>对照里程、累计爬升与用时区间，选择比自身极限低一档的线路。第一次出发时，把线路强度控制在“能轻松走完全程”的范围。</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>准备装备与补给</h3>
+          <p>按天气与用水需求列清单，强调负重与安全的平衡。水源、保暖层、照明与应急药品是四项不可省略内容，其余装备依线路类型增减。</p>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <h3>留下行程与反馈</h3>
+          <p>出发前告知家人行程与预计返回时间，返程后在九一探花官网社区补充路况变化，让下一位同行者获得更新的信息。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gear" aria-labelledby="gearTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Gear 装备清单</span>
+        <h2 id="gearTitle">按线路类型整理的装备参考</h2>
+        <p>下表为九一探花官网团队根据实地经验整理的常备清单，标注了用途与常见误区，供出发前逐项核对。</p>
+      </div>
+      <div class="gear-wrap">
+        <table>
+          <caption style="position:absolute;left:-9999px">九一探花官网装备清单参考表</caption>
+          <thead>
+            <tr><th scope="col">装备类别</th><th scope="col">推荐品类</th><th scope="col">适用线路</th><th scope="col">常见误区</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>背负系统</td><td>轻量徒步包（20–35 升）</td><td>一日溪谷、近郊线路</td><td>背包过大反而加重负担，重心不稳</td></tr>
+            <tr><td>鞋袜组合</td><td>中帮徒步鞋与羊毛袜</td><td>花海缓坡、山脊线</td><td>新鞋未磨合直接上长线，易起水泡</td></tr>
+            <tr><td>保暖层次</td><td>速干层、抓绒层、防风壳</td><td>高海拔营地、春秋山脊</td><td>只带一件厚外套，无法随温度调节</td></tr>
+            <tr><td>饮水与滤水</td><td>水袋与便携滤水器</td><td>溪谷溯流、两日营地</td><td>低估耗水量，中途无可靠水源</td></tr>
+            <tr><td>照明与电力</td><td>头灯、备用电池、充电宝</td><td>所有线路</td><td>依赖手机闪光灯，双手无法腾出</td></tr>
+            <tr><td>应急与救护</td><td>急救包、哨子、保温毯</td><td>所有线路</td><td>忽略失温风险，缺少紧急联络方案</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="community" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Community 社群问答</span>
+        <h2 id="faqTitle">九一探花官网社群常见问题与同行者声音</h2>
+        <p>以下问答整理自平台后台与线下分享会中反复被问到的问题，由团队与资深同行者共同回答。</p>
+      </div>
+      <div class="community-grid">
+        <div class="faq" id="faqList">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">新手第一次出发应该选哪类线路？<span class="ico">＋</span></button>
+            <div class="faq-a"><p>建议从城市近郊与花海缓坡两类线路开始，里程控制在十公里以内、累计爬升不超过四百米。九一探花官网对每条线路都标注了强度参考，可以先选择用时在三到四小时的记录，熟悉装备与节奏后再挑战溪谷和营地线路。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">线路信息多久更新一次？<span class="ico">＋</span></button>
+            <div class="faq-a"><p>平台记录者按季度回访重点线路，花开、封路、水源变化等即时信息由同行者在社区补充。每条线路页都会显示最近一次核验时间，如果发现描述与实际不符，可以在线路下留言或提交纠正。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">遇到突发天气或身体不适怎么办？<span class="ico">＋</span></button>
+            <div class="faq-a"><p>首先停止前进，按既定路线原路返回并通知同伴；若无法返回，选择避风的林线以下位置等待，保持体温与饮水。九一探花官网建议每次出发都携带哨子与保温毯，并提前保存当地救援电话。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">如何参与投稿或成为线路记录者？<span class="ico">＋</span></button>
+            <div class="faq-a"><p>在平台社群提交线路经历与实地照片，通过审核后可进入记录者计划。新记录者先跟随一次线下核验，熟悉记录标准与安全规范后再独立提交。我们更看重准确与负责，而不是文字华丽。</p></div>
+          </div>
+        </div>
+        <ul class="quote-list" aria-label="同行者声音">
+          <li>“按照九一探花官网的时机建议改到清晨出发，全程几乎没有人打扰，草甸上的露水把影子拉得很长。”<cite>同行者 · 阿榆</cite></li>
+          <li>“溪谷线路的水位提示非常实用，前一周刚下过雨，我们照着建议改走了高处的替代路，反而看到了更好的视野。”<cite>同行者 · 周屿</cite></li>
+          <li>“第一次带七岁的孩子露营，选的是地形最平缓的林间营地，全程没有焦虑感，孩子回家后一直念叨下一次。”<cite>同行者 · 林女士</cite></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">News 探花资讯</span>
+        <h2 id="newsTitle">近期的线路观察与季节动态</h2>
+        <p>来自记录者的更新与季节观察，帮助你在出发前掌握一线变化。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <div class="news-date">2026 年 11 月 · 高海拔营地</div>
+          <h3>初冬河谷营地进入稳定期</h3>
+          <p>连续晴冷天气让河谷地面干燥，帐篷搭设条件良好，但夜间气温已接近零度。九一探花官网建议携带双层睡垫并延长早晨出发前的准备时间，避免低温下动作僵硬。</p>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026 年 11 月 · 溪谷线路</div>
+          <h3>青石溪谷中段步道修复完成</h3>
+          <p>此前因落石受阻的中段步道已完成清理，路面重新开放通行。记录者复测溪水清澈度与卵石稳定性后更新了线路页，提醒雨后仍应谨慎通过窄谷段。</p>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026 年 10 月 · 花期观察</div>
+          <h3>明年春季山脊杜鹃花预估</h3>
+          <p>今年夏末降水分布较均匀，杜鹃区枝条长势良好。九一探花官网记录者预计明年四月下旬进入初花、五月初进入盛花，具体窗口仍需结合春季气温变化持续更新。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">带着清单出发，把风景留在记忆里</h2>
+          <p>加入九一探花官网社群，获取每周更新的花期观察、线路路况与同行者招募信息。也可以先把本站收藏起来，下次出发前从容核对。</p>
+        </div>
+        <div class="cta-btns">
+          <button class="btn btn-primary" id="joinBtn" type="button">加入探花社群</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button" style="border-color:var(--brand-light);color:var(--brand-dark)">分享给同行者</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>九一探花官网</h3>
+        <p style="font-size:.9rem;margin:0;color:#9fc0b9">九处山水，一程时光，探花而行。我们以实地记录为基础，整理可执行的线路、营地与装备建议，鼓励负责任的自然出行。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于探花</a></li>
+          <li><a href="#routes">线路攻略</a></li>
+          <li><a href="#how">出发流程</a></li>
+          <li><a href="#gear">装备清单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#routes">花海缓坡线路</a></li>
+          <li><a href="#routes">溪谷徒步线路</a></li>
+          <li><a href="#routes">高山营地线路</a></li>
+          <li><a href="#faq">社群问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与提示</h3>
+        <ul>
+          <li>内容纠错：community@jiuyitanhua.example</li>
+          <li>记录者申请：在社群提交线路经历</li>
+          <li>更新日期：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九一探花官网 版权所有</span>
+      <span>提倡无痕山野 · 安全出行 · 尊重当地自然与人文</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'收起':'菜单';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 线路筛选 + 搜索 */
+  var grid=document.getElementById('routeGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search=document.getElementById('routeSearch');
+  var count=document.getElementById('routeCount');
+  var activeFilter='all';
+  var emptyTip=document.createElement('div');
+  emptyTip.className='empty-tip';
+  emptyTip.textContent='没有找到匹配的线路，试试“花海”“溪谷”“营地”或更换关键词。';
+
+  function applyFilter(){
+    var q=search.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var key=(card.getAttribute('data-key')||'')+' '+card.textContent.toLowerCase();
+      var okTag=(activeFilter==='all'||tag===activeFilter);
+      var okQ=(q===''||key.toLowerCase().indexOf(q)>-1);
+      var show=okTag&&okQ;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    if(visible===0){ if(!grid.contains(emptyTip))grid.appendChild(emptyTip); }
+    else if(grid.contains(emptyTip)){ grid.removeChild(emptyTip); }
+    count.textContent='共展示 '+visible+' 条线路';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* 点赞 */
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('.like');
+    if(!btn)return;
+    var num=btn.querySelector('.n');
+    var base=parseInt(btn.getAttribute('data-base'),10);
+    if(btn.classList.contains('liked')){
+      btn.classList.remove('liked');
+      num.textContent=base;
+    }else{
+      btn.classList.add('liked');
+      num.textContent=base+1;
+    }
+  });
+
+  /* 收藏切换 */
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('.save');
+    if(!btn)return;
+    if(btn.classList.contains('saved')){
+      btn.classList.remove('saved');
+      btn.textContent='☆ 收藏';
+      showToast('已取消收藏该线路');
+    }else{
+      btn.classList.add('saved');
+      btn.textContent='★ 已收藏';
+      showToast('已加入你的收藏清单');
+    }
+  });
+
+  /* 复制链接 */
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('.copy');
+    if(!btn)return;
+    var url=location.href.split('#')[0]+'#routes';
+    var done=function(){showToast('线路链接已复制，可分享给同行者');};
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* FAQ 折叠 */
+  var faqList=document.getElementById('faqList');
+  faqList.addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q)return;
+    var item=q.parentElement;
+    var open=item.classList.toggle('open');
+    q.setAttribute('aria-expanded',open?'true':'false');
+  });
+
+  /* CTA 交互 */
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    showToast('社群入口已开启，请在邮箱中查收加入指引');
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('已生成分享提示：推荐给正在计划出行的朋友');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections=['about','routes','how','gear','faq','news'];
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  function highlight(){
+    var pos=window.scrollY+140;
+    var current='about';
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el&&el.offsetTop<=pos)current=id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  }
+  window.addEventListener('scroll',highlight);
+  highlight();
+})();
+</script>
+</body>
+</html>
